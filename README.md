@@ -94,12 +94,12 @@ reiniciar(): Reinicia el juego para una nueva partida
 
 🧪 TESTS
 
-Ejecutar Tests Individuales
-Tests de Tablero
+
+Tests de Tablero:
 python -m unittest test_tablero.py 
 
-Tests de Jugador
+Tests de Jugador:
 python -m unittest test_jugador.py 
 
-Tests de Tateti
+Tests de Tateti:
 python -m unittest test_tateti.py 

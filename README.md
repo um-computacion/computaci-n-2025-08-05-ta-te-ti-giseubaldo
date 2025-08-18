@@ -1,4 +1,4 @@
-Ta-Te-Ti en Python
+TA-TE-TI EN PYTHON
 
 Un juego clásico de Ta-Te-Ti implementado en Python con arquitectura orientada a objetos. 
 
@@ -8,6 +8,7 @@ Este proyecto implementa el juego tradicional del Ta-Te-Ti en Python. El juego p
 
 🏗️ Arquitectura
 El proyecto está diseñado siguiendo el patrón de arquitectura por capas:
+
 CLI (Interfaz de Usuario)
     ↓
 Tateti (Controlador Principal)
@@ -45,6 +46,7 @@ Tablero de referencia:
 
 
 📁 Estructura del Proyecto
+
 tateti-python/
 │
 ├── cli.py                 # Interfaz de línea de comandos

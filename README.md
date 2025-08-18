@@ -1,4 +1,6 @@
 # TA-TE-TI EN PYTHON
+Alumna: Gisela Ubaldo
+Carrera: Ingeneria en Informatica 
 
 Un juego clásico de Ta-Te-Ti implementado en Python con arquitectura orientada a objetos. 
 

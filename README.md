@@ -1,12 +1,12 @@
-TA-TE-TI EN PYTHON
+# TA-TE-TI EN PYTHON
 
 Un juego clásico de Ta-Te-Ti implementado en Python con arquitectura orientada a objetos. 
 
-🎯 Descripción
+🎯 DESCRIPCION 
 Este proyecto implementa el juego tradicional del Ta-Te-Ti en Python. El juego permite a dos jugadores competir alternadamente colocando sus fichas (X y O) en un tablero de 3x3, con el objetivo de conseguir tres fichas consecutivas en línea horizontal, vertical o diagonal.
 
 
-🏗️ Arquitectura
+🏗️ ARQUITECTURA 
 El proyecto está diseñado siguiendo el patrón de arquitectura por capas:
 
 CLI (Interfaz de Usuario)
@@ -16,36 +16,30 @@ Tateti (Controlador Principal)
 Tablero + Jugador (Modelos)
 
 
-🚀 Instalación
+🚀 INSTALACION 
 
 Requisitos
 Python 3.6 o superior
 
-🎮 Uso
+🎮 USO
 
 Ejecutar el Juego
 python cli.py
 
-Flujo del Juego
+FLUJO DE JUEGO
 
 Configuración: Ingresa los nombres de los jugadores
+
 Juego: Los jugadores alternan turnos ingresando coordenadas (fila, columna)
+
 Victoria/Empate: El juego detecta automáticamente el final
+
 Nueva Partida: Opción de jugar múltiples partidas
 
-Formato de Entrada
-Las coordenadas van de 0 a 2 para filas y columnas
-Tablero de referencia:
-
-   0   1   2
-0    |   |  
-  -----------
-1    |   |  
-  -----------
-2    |   |
+Formato de Entrada: Las coordenadas van de 0 a 2 para filas y columnas
 
 
-📁 Estructura del Proyecto
+📁 ESTRUCTURA DEL PROYECTO
 
 tateti-python/
 │
@@ -62,8 +56,9 @@ tateti-python/
 │
 └── README.md     
 
-🔧 Clases y Métodos
-📋 Clase Tablero
+🔧 CLASES Y METODOS 
+
+📋 CLASE TABLERO:
 Maneja la lógica del tablero de juego.
 Métodos Principales:
 
@@ -77,7 +72,7 @@ Excepciones:
 
 PosOcupadaException: Se lanza cuando se intenta ocupar una casilla ya ocupada
 
-👤 Clase Jugador
+👤 CLASE JUGADOR
 Representa a un jugador del juego.
 Métodos Principales:
 
@@ -85,7 +80,7 @@ __init__(nombre, simbolo): Inicializa jugador con nombre y símbolo
 obtener_nombre(): Retorna el nombre del jugador
 obtener_simbolo(): Retorna el símbolo del jugador (X u O)
 
-🎯 Clase Tateti
+🎯 CLASE TA-TE-TI
 Controlador principal que coordina el juego.
 Métodos Principales:
 
@@ -96,14 +91,14 @@ obtener_jugador_actual(): Retorna el jugador del turno actual
 esta_terminado(): Verifica si el juego ha terminado
 reiniciar(): Reinicia el juego para una nueva partida
 
-🧪 Tests
+🧪 TESTS
 
 Ejecutar Tests Individuales
-# Tests de Tablero
+Tests de Tablero
 python -m unittest test_tablero.py 
 
-# Tests de Jugador
+Tests de Jugador
 python -m unittest test_jugador.py 
 
-# Tests de Tateti
+Tests de Tateti
 python -m unittest test_tateti.py 
